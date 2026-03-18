@@ -39,3 +39,11 @@ nav button{
     padding: 5px 8px;
     color: white;
 }
+h1{
+    color: rgb(244, 90, 34);
+    margin-left: 24px;
+}
+#section_menu{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+}
